@@ -1,0 +1,100 @@
+{
+  "users": [
+    {
+      "email": "kenzinho@mail.com",
+      "password": "$2a$10$YQiiz0ANVwIgpOjYXPxc0O9H2XeX3m8OoY1xk7OGgxTnOJnsZU7FO",
+      "name": "Kenzinho",
+      "age": 38,
+      "id": 1
+    },
+    {
+      "email": "nei0304@gmail.com",
+      "password": "$2a$10$BGP7hRXeLmkariWeFxjEJ.fq6g1Q4ZZEf.qPm/rFKlA1GNtPzuX/i",
+      "username": "Nei0304",
+      "id": 2
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Camisa",
+      "description": "This is a description of Product 1.",
+      "price": 10.99,
+      "quantity": 0,
+      "category": "Sapato",
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 2,
+      "name": "Calça",
+      "price": 19.99,
+      "quantity": 0,
+      "category": "Roupas",
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 3,
+      "name": "Tênis",
+      "price": 5.99,
+      "quantity": 0,
+      "category": "Calçados",
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 4,
+      "name": "Blusa",
+      "price": 15.99,
+      "quantity": 0,
+      "category": "Roupas",
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 5,
+      "name": "Sandália",
+      "price": 25.99,
+      "quantity": 0,
+      "category": "Calçados",
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 6,
+      "name": "Jaqueta",
+      "price": 49.99,
+      "quantity": 0,
+      "category": "Roupas",
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 7,
+      "name": "Bota",
+      "price": 39.99,
+      "quantity": 0,
+      "category": "Calçados",
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 8,
+      "name": "Vestido",
+      "price": 29.99,
+      "quantity": 0,
+      "category": "Roupas",
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 9,
+      "name": "Chinelo",
+      "price": 9.99,
+      "quantity": 0,
+      "category": "Calçados",
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 10,
+      "name": "Saia",
+      "price": 19.99,
+      "quantity": 0,
+      "category": "Roupas",
+      "image": "https://via.placeholder.com/150"
+    }
+  ]
+}

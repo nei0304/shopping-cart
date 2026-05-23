@@ -1,0 +1,18 @@
+yarn add eslint-plugin-react -D
+yarn add prettier -D
+yarn add tailwindcss postcss autoprefixer -D
+yarn tailwindcss init -p
+yarn add eslint-plugin-tailwindcss -D
+yarn add prettier-plugin-tailwindcss -D
+yarn add tailwind-merge tailwind-variants -D
+yarn add react-router-dom
+yarn add tailwindcss @tailwindcss/vite
+yarn add lodash
+yarn add @types/lodash -D
+
+yarn add json-server -g
+yarn add axios
+yarn add @tanstack/react-query
+yarn add react-icons
+
+baixar a exteção do EditorConfig for VS code
